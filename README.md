@@ -1,4 +1,4 @@
-**# The Word Game
+**The Word Game**  
 **Developer:** Eric Williams  
 **Engine:** Unreal Engine 5
 
@@ -24,16 +24,16 @@ The game screen can accommodate up to twenty-two characters by dynamically shrin
 
 **BP_Players:** Handles the primary dictionary filtering algorithms and predictive AI simulation logic.
 
-**WBP_LayoutController:** Handles global UI management and the coordination of all blueprint widgets.
+**WBP_LayoutController:** Handles global UI management and the coordination of all Blueprint widgets.
 
 **WBP_GameScreen:** Handles the specific gameplay interface logic, dynamic character scaling, and UMG animations.
 
 ---
 
 ## Sources & Credits
-* **Word List:** dwyl/english-words
-* **Learning Resources:** Unreal Engine Forums, SmartPoly YouTube, Ask A Dev Youtube
+* **Word List:** dwyl/english-words.
+* **Learning Resources:** Unreal Engine Forums, SmartPoly YouTube, Ask A Dev Youtube.
 * **Original Game:** Based on the classic game "Ghost."
 
 ---
-*Note: Unreal Engine .uasset files are binary. To view the actual Blueprint node graphs behind these files, please refer to the screenshots in my submitted portfolio.***
+*Note: Unreal Engine .uasset files are binary. To view the actual Blueprint node graphs behind these files, please refer to the screenshots in my submitted portfolio.*
