@@ -26,7 +26,7 @@ The game screen can accommodate up to twenty-two characters by dynamically shrin
 
 **WBP_LayoutController:** Handles global UI management and the coordination of all blueprint widgets.
 
-**WB_GameScreen:** Handles the specific gameplay interface logic, dynamic character scaling, and UMG animations.
+**WBP_GameScreen:** Handles the specific gameplay interface logic, dynamic character scaling, and UMG animations.
 
 ---
 
